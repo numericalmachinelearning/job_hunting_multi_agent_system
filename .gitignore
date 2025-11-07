@@ -1,0 +1,22 @@
+# Environment & Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Personal Files
+cv.txt
+resume.*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Output
+*.log
+*.json
